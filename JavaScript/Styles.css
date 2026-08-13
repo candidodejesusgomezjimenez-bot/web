@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI';
+}
+
+h1{
+    text-align: center;
+    margin-top: 1em;    
+}
+
+.search-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1em;
+    gap: .5em;
+}
+
+.search-container input{
+    font-size: 1em;
+    border: 3px solid #cc0000;
+    padding: 12px;
+    height: 20px;
+    border-radius: 5px;
+    outline: none;
+}
+.pakedex-container{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.pakedex-container h2{
+    text-align: center;
+    margin-top: 0;
+
+}
+
+
+
+
+
+
+
+
